@@ -1,0 +1,252 @@
+[gd_scene format=3 uid="uid://bc04jgq832nvc"]
+
+[ext_resource type="Script" uid="uid://bml21q6iedb32" path="res://Main.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dm5jrnxmxnuof" path="res://Ball.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://dkq1swbmmxmbq" path="res://assets/Bouncy Platform Long.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://caj2frk7jybkq" path="res://lcm-B158-top_03.webp" id="4_fos0i"]
+[ext_resource type="Texture2D" uid="uid://dp8l7oepupjee" path="res://1124dce447e9bfd5a10ebe0286614570.png" id="5_3dxm6"]
+
+[sub_resource type="PhysicsMaterial" id="9"]
+bounce = 0.5
+
+[sub_resource type="CapsuleShape2D" id="2"]
+radius = 28.7617
+height = 309.37
+
+[node name="Main" type="Node" unique_id=536664699]
+script = ExtResource("1")
+Ball = ExtResource("2")
+
+[node name="WallContainer" type="Node" parent="." unique_id=2056093242]
+
+[node name="Wall6" type="StaticBody2D" parent="WallContainer" unique_id=1067806103]
+position = Vector2(771, 618)
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall6" unique_id=968798523]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall6" unique_id=1129037675]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall6" unique_id=199408853]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall7" type="StaticBody2D" parent="WallContainer" unique_id=1434579494]
+position = Vector2(170, 619)
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall7" unique_id=447631373]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall7" unique_id=1382954964]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall7" unique_id=2052443559]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall8" type="StaticBody2D" parent="WallContainer" unique_id=1024259696]
+position = Vector2(338, 618)
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall8" unique_id=1674634514]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall8" unique_id=823149253]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall8" unique_id=1637611941]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall9" type="StaticBody2D" parent="WallContainer" unique_id=1034978738]
+position = Vector2(994, 616)
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall9" unique_id=703470127]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall9" unique_id=839291241]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall9" unique_id=528680661]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall10" type="StaticBody2D" parent="WallContainer" unique_id=1455932155]
+position = Vector2(600, 266)
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall10" unique_id=1753498332]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall10" unique_id=238416169]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall10" unique_id=417048360]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall11" type="StaticBody2D" parent="WallContainer" unique_id=954334299]
+position = Vector2(248, 445)
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall11" unique_id=1107832176]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall11" unique_id=1091754079]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall11" unique_id=1596946555]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall12" type="StaticBody2D" parent="WallContainer" unique_id=1294303001]
+position = Vector2(955, 96)
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall12" unique_id=2033484960]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall12" unique_id=809657313]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall12" unique_id=293713748]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall13" type="StaticBody2D" parent="WallContainer" unique_id=971040522]
+position = Vector2(24.99997, 426.99994)
+rotation = 1.5619618
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall13" unique_id=2131723927]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall13" unique_id=359134830]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall13" unique_id=1418045847]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall14" type="StaticBody2D" parent="WallContainer" unique_id=628795633]
+position = Vector2(34, 169.99991)
+rotation = 1.5619618
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall14" unique_id=1969978434]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall14" unique_id=43039770]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall14" unique_id=816267685]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall15" type="StaticBody2D" parent="WallContainer" unique_id=1748768963]
+position = Vector2(1129.0001, 169.99991)
+rotation = 1.5619618
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall15" unique_id=924541322]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall15" unique_id=1018079097]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall15" unique_id=448788099]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall16" type="StaticBody2D" parent="WallContainer" unique_id=1129826776]
+position = Vector2(1130.0001, 427)
+rotation = 1.5619618
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall16" unique_id=1561632488]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall16" unique_id=993085423]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall16" unique_id=957088505]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall17" type="StaticBody2D" parent="WallContainer" unique_id=946992786]
+position = Vector2(256.99997, 68)
+rotation = 0.056205273
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall17" unique_id=1411693078]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall17" unique_id=1910720528]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall17" unique_id=689852968]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="Wall18" type="StaticBody2D" parent="WallContainer" unique_id=148898744]
+position = Vector2(942.0001, 407.99994)
+rotation = 2.792159
+physics_material_override = SubResource("9")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/Wall18" unique_id=16771159]
+texture = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/Wall18" unique_id=2108675702]
+rotation = 1.5708
+shape = SubResource("2")
+
+[node name="LcmB158Top03" type="Sprite2D" parent="WallContainer/Wall18" unique_id=1090714383]
+position = Vector2(-4, 0.99999994)
+rotation = 0.0023629512
+scale = Vector2(0.38233685, -0.12730654)
+texture = ExtResource("4_fos0i")
+
+[node name="1124Dce447e9Bfd5a10Ebe0286614570" type="Sprite2D" parent="WallContainer" unique_id=77033507]
+position = Vector2(592, 578)
+scale = Vector2(0.53570163, 0.52900577)
+texture = ExtResource("5_3dxm6")
